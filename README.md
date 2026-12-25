@@ -8,13 +8,13 @@ I spent Aug 2021 – Aug 2025 at Alstom, working on 70+ penetration testing
 engagements and 90+ vulnerability management projects, and I'm now finishing
 my M.S. in Cybersecurity at UNC Charlotte (CGPA 3.9/4.0).
 
-Based in Charlotte, NC. Currently preparing for the OSCP (exam November 2026).
+Based in Charlotte, NC. Currently preparing for the OSCP (in progress).
 
 ## 💼 Experience
 
 - 🔐 Cybersecurity Engineer @ Alstom (Aug 2021 – Aug 2025)
 - 👨‍🎓 M.S. Cybersecurity @ UNC Charlotte (Aug 2025 – Dec 2026)
-- ☁️ Graduate Cloud Security Teaching Assistant @ UNC Charlotte (Feb 2026 – Present)
+- ☁️ Graduate Cloud Security Teaching Assistant @ UNC Charlotte (Feb 2026 – Dec 2026)
 
 ## 🛠️ Technical SkillSet
 
@@ -33,7 +33,7 @@ Based in Charlotte, NC. Currently preparing for the OSCP (exam November 2026).
 
 ## 🔭 What I'm currently working on
 
-- Preparing for the OSCP (November 2026)
+- Preparing for the OSCP (in progress)
 - Machine Learning Network Anomaly Detection pipeline — Random Forest on
   NSL-KDD, ~99.5% test accuracy
 - Open to Cybersecurity Engineer, SOC Analyst, Vulnerability Management,
